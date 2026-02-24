@@ -1,0 +1,22 @@
+{
+  "name": "remotion-mastery",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render src/index.ts MainVideo out/video.mp4",
+    "render": "remotion render src/index.ts MainVideo out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.248",
+    "@remotion/google-fonts": "4.0.248",
+    "@remotion/transitions": "4.0.248",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.248"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
